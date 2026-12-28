@@ -1,0 +1,29 @@
+// SPDX-License-Identifier: CC-BY-SA-4.0
+// Copyright (c) Jonathan D.A. Jewell
+= Awesome Arrow (Reversible)
+:toc:
+
+Documentation-first catalogue for Eli Rose's reversible imperative Arrow (2015). Not Apache Arrow, not Kotlin Arrow, not Hughes arrows.
+
+== Start here
+* https://digitalcommons.oberlin.edu/honors/270/[Arrow: A Modern Reversible Programming Language] - Eli Rose, Oberlin honors thesis 2015, open access landing page.
+* https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=oberlin1443226400[OhioLINK record] - metadata, advisor Robert Geitz.
+* https://github.com/erose[erose on GitHub] - author profile; ArrowLanguage listed as Python implementation of a reversible imperative language.
+
+== Language shape
+* Reversible imperative, interpreted, functions and uncall.
+* Types Num (infinite-precision rational), List, String, Boolean.
+* Multiplication/division paired via rationals; list push/pop paired.
+* Every statement needs an inverse; sequence inversion reverses order.
+
+== Learning and errors
+* Destructive assignment loses information: use reversible updates.
+* Conditionals/loops need exit/entry assertions so backward execution can choose branch/iteration.
+* Check inverse by round-trip: program then inverse returns exact starting store.
+* Watch division by zero, rational growth, list aliasing/mutation, assertion mismatch.
+
+== Related
+* Janus, RFun, reversible computing, program inversion.
+* Sibling catalogue: awesome-janus (proposed).
+
+Licence: CC-BY-SA-4.0 for this catalogue prose. Linked works retain their own licences.
